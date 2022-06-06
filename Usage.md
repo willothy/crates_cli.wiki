@@ -3,6 +3,12 @@
 
 #### Find
 `cargo crate find [OPTIONS] <name>`
+
+###### Args
+`<name>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+The name (or partial name) of a crate to search for.
+
 ###### Options
 `-f, --filter`
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
