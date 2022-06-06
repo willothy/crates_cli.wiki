@@ -1,3 +1,3 @@
 ## Commands
-### [Find](https://github.com/willothy/crates_cli/wiki/)<br>
-### [Show](https://github.com/willothy/crates_cli/wiki/)<br><br>
+### [Find](https://github.com/willothy/crates_cli/wiki/Command:-Find)<br>
+### [Show](https://github.com/willothy/crates_cli/wiki/Command:-Show)<br><br>
