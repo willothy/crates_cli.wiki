@@ -1,8 +1,14 @@
 #### Show
-`cargo crate show <name>`<br><br>
+Usage: `cargo crate show <name>`<br>
+
+###### Args
+`<name>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+The name of a crate to view.
+<br><br>
 
 #### Find
-`cargo crate find [OPTIONS] <name>`
+Usage: `cargo crate find [OPTIONS] <name>`
 
 ###### Args
 `<name>`
