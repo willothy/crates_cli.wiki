@@ -60,3 +60,16 @@ Sort by oldest first, instead of newest first
 `-m, --max_results <max_results>`
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 Set the maximum results to show, defaults to all
+
+***
+
+### Deps
+Display dependencies of a crate
+Usage: `cargo crate show <name>`<br>
+
+###### Args
+`<name>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+The name of a crate to view the dependencies of
+<br>
+***
