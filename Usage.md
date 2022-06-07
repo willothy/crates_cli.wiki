@@ -1,5 +1,5 @@
 ### Show
-Display metadata for a crate
+Display metadata for a crate<br>
 Usage: `cargo crate show <name>`<br>
 
 ###### Args
@@ -10,7 +10,7 @@ The name of a crate to view
 ***
 
 ### Find
-Search for a crate on crates.io
+Search for a crate on crates.io<br>
 Usage: `cargo crate find [OPTIONS] <name>`
 
 ###### Args
@@ -40,8 +40,8 @@ Note:
 
 ***
 ### Versions
-Display available versions for a crate
-Usage: `cargo crate versions [OPTIONS] <name>
+Display available versions for a crate<br>
+Usage: `cargo crate versions [OPTIONS] <name>`
 
 ###### Args
 `<name>`
@@ -64,7 +64,7 @@ Set the maximum results to show, defaults to all
 ***
 
 ### Deps
-Display dependencies of a crate
+Display dependencies of a crate<br>
 Usage: `cargo crate show <name>`<br>
 
 ###### Args
